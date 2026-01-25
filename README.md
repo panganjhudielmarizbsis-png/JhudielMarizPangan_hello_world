@@ -12,8 +12,8 @@ Flask - A small and simple Python tool used to build websites quickly without ne
 2.)Open your terminal and run: pip install flask
 
 3.)Create a new Python project named 
-
 JhudielMarizPangan_hello_world.
+
 4.)Under the project directory, create a new Python file named app.py.
 
 5.)Copy the code from  and paste it into your local PanganJhudielMarizG._hello_world/app.py
